@@ -2,8 +2,13 @@
 
 TakeMeter is a fine tuned text classifier that rates discourse quality in NBA subreddits. It labels a post as `analysis` (a structured argument backed by real evidence), `hot_take` (a confident opinion with no evidence behind it), or `reaction` (an emotional response with little or no argument). Check [planning.md](planning.md) for the full design process, decision rules, and working notes behind these choices.
 
-## Demo
+## Video Demo
 
+<p align="center">
+  <a href="https://youtu.be/uMKDxjkuNho">
+    <img src="https://img.youtube.com/vi/uMKDxjkuNho/maxresdefault.jpg" alt="Demo" width="70%">
+  </a>
+</p>
 
 ## Community
 
